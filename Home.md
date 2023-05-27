@@ -12,3 +12,5 @@ The main goal of this project is to explore DBpedia's potential at enriching the
 
 # Updates
 
+- [Community Bonding Period](https://github.com/AlvaroJoseLopes/Knowledge-Graph-aware-Recommender-Systems-with-DBpedia/wiki/Community-Bonding-Period)
+
