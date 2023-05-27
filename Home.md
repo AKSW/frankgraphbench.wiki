@@ -1,4 +1,4 @@
-Hello Everyone! So I am here to present my work and contributions I made for the project [Knowledge Graph aware Recommendation System with DBpedia](https://summerofcode.withgoogle.com/programs/2023/projects/3NTZTLYb) for Google Summer of Code 2023. The project is under the supervision of DBpedia.
+Hello Everyone! So I am here to present my work and contributions I made for the project [Knowledge Graph aware Recommendation System with DBpedia](https://summerofcode.withgoogle.com/programs/2023/projects/3NTZTLYb) during Google Summer of Code 2023 program. The project is under the supervision of DBpedia.
 
 This wiki contains weekly updates on the project and other useful documentations.
 
