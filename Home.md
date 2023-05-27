@@ -1,4 +1,6 @@
-This wiki contains weekly updates on the project [Knowledge Graph aware Recommendation System with DBpedia](https://summerofcode.withgoogle.com/programs/2023/projects/3NTZTLYb) for Google Summer of Code 2023.
+Hello Everyone! So I am here to present my work and contributions I made for the project [Knowledge Graph aware Recommendation System with DBpedia](https://summerofcode.withgoogle.com/programs/2023/projects/3NTZTLYb) for Google Summer of Code 2023. The project is under the supervision of DBpedia.
+
+This wiki contains weekly updates on the project and other useful documentations.
 
 # Project's summary
 
@@ -10,7 +12,7 @@ The main goal of this project is to explore DBpedia's potential at enriching the
 - **Data Enriching**: Build SPARQL queries to enrich RS datasets with useful DBpedia`s properties.
 - **Framework Implementation**: for reproducible experiments.
 
-# Updates
+# Weekly updates
 
 - [Community Bonding Period](https://github.com/AlvaroJoseLopes/Knowledge-Graph-aware-Recommender-Systems-with-DBpedia/wiki/Community-Bonding-Period)
 
