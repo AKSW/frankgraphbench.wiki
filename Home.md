@@ -14,5 +14,6 @@ The main goal of this project is to explore DBpedia's potential at enriching the
 
 # Weekly updates
 
-- [Community Bonding Period](https://github.com/AlvaroJoseLopes/Knowledge-Graph-aware-Recommender-Systems-with-DBpedia/wiki/Community-Bonding-Period)
+- [Community Bonding Period](Community-Bonding-Period)
+- [Week 1](week1)
 
