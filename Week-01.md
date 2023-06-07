@@ -2,14 +2,14 @@
 This week I devoted my time to Entity linking step for Data Integration. This step goal is to match each item, of a RS dataset, with their corresponding DBpedia's resource. I was able to code:
 - Bash scripts to download the supported datasets (inside `datasets/` folder).
 - A data integration CLI script (`data_integration.py`), that can convert the item, user and rating data into a standardized *.csv* file. This script can also map each item from the chosen dataset with their corresponding DBpedia's URI through SPARQL queries.
-- The Data Integration module (`data_integration/`), has the `Dataset` base class from which each RS dataset derived class will be derived. Through the methods provided by this class the data integration script will be able to convert the RS dataset into a standardized *.csv* file and match each item with DBpedia resources.
+- The Data Integration module (`data_integration/`), has the `Dataset` base class from which each RS dataset class will be derived. Through the methods provided by this class, the data integration script will be able to convert the RS dataset into a standardized *.csv* file and match each item with DBpedia resources.
 - The `MovieLens` class, derived from `Dataset`, loads the dataset and provides the main methods responsible for dealing with the specificities when converting the MovieLens dataset to a standardized *.csv* and matching items with DBpedia. MovieLens-100k and MovieLens-1M are supported by the classes `MovieLens100k` and `MovieLens1M`, respectively.
 - Prior Results of baselines: 
   - **MovieLens-100k:** 
   - **MovieLens-1M:**
 
 # What was done
-As proposed for the project timeline, this first week was devoted to the Entity Linking step, for Data Integration. The main contributions were:
+As proposed for the project timeline, this first week was devoted to the Entity Linking step, of Data Integration Module. The main contributions were:
 
 - Implemented Bash scripts to easily download the supported datasets;
 - Implemented Entity Linking functionality on Data Integration script (mapping with DBpedia);
@@ -66,14 +66,14 @@ Check Makefile for more examples.
 
 # Data Integration Module
 
-This module (`data_integration`) includes the main classes and methods to be provided to the Data Integration script. For now, this module contains only the necessary methods for entity linking and converting data info (user, item and rating).
+This module (`data_integration`) includes the main classes and methods to be provided to the Data Integration script. For now, this module contains only the necessary methods for entity linking and converting dataset info (user, item and rating).
 
 The file `dataset.py` contains the `Dataset` base class from which each RS dataset class will be derived. Each extension of `Dataset` class will need to override the following methods, considering each dataset specificity:
-- `load_item_data()`: should return a pd.Dataframe() containing each item info.
-- `load_user_data()`: should return a pd.Dataframe() containing each user info.
-- `load_rating_data()`: should return a pd.Dataframe() containing each rating info.  
-- `entity_linking(df_item)`: takes as argument a pd.Dataframe() corresponding to the item data and returns a pd.Dataframe() containing each *item_id* and their mapped *URI*. 
-- `get_query_params()`: should return a dictionary to substitute query_template placeholders ([`string.Template`](https://docs.python.org/pt-br/3.10/library/string.html#string.Template)).
+- `load_item_data()`: should return a `pd.Dataframe()` containing each item info.
+- `load_user_data()`: should return a `pd.Dataframe()` containing each user info.
+- `load_rating_data()`: should return a `pd.Dataframe()` containing each rating info.  
+- `entity_linking(df_item)`: takes as argument a `pd.Dataframe()` corresponding to the item data and returns a `pd.Dataframe()` containing each *item_id* and their mapped *URI*. 
+- `get_query_params()`: should return a python dictionary to substitute query_template placeholders ([`string.Template`](https://docs.python.org/pt-br/3.10/library/string.html#string.Template.substitute)).
 
 Also, some others attributes of `Dataset` should be provided, such as which features will be extracted from the dataset. Indicated in `data_integration/dataset.py`.
 
@@ -95,7 +95,7 @@ dataset2class = {
 Finally, `movielens.py` contains the `MovieLens` derived class of `Dataset` and override the required methods considering this dataset specificity.
 
 # MovieLens Entity Linking baseline
-When mapping each RS dataset with DBpedia resources, it's important to analyse the fields provided by the dataset and find the one that could be useful when mapping. 
+When mapping each RS dataset with DBpedia resources, it's important to analyse the fields provided by the dataset and find the ones that could be useful when mapping. 
 
 In the case of MovieLens, the most important field is the movie title. The dataset documentation indicates that the title are identical to titles provided by the IMDB (including year of release), which has the pattern: 
 - "\$MOVIE_TITLE (\$YEAR_OF_RELEASE)" 
