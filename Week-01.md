@@ -5,8 +5,8 @@ This week I devoted my time to Entity linking step for Data Integration. This st
 - The Data Integration module (`data_integration/`), has the `Dataset` base class from which each RS dataset class will be derived. Through the methods provided by this class, the data integration script will be able to convert the RS dataset into a standardized *.csv* file and match each item with DBpedia resources.
 - The `MovieLens` class, derived from `Dataset`, loads the dataset and provides the main methods responsible for dealing with the specificities when converting the MovieLens dataset to a standardized *.csv* and matching items with DBpedia. MovieLens-100k and MovieLens-1M are supported by the classes `MovieLens100k` and `MovieLens1M`, respectively.
 - Prior Results of baselines: 
-  - **MovieLens-100k:** 
-  - **MovieLens-1M:**
+  - **MovieLens-100k:** 1462 matches in a total of 1681 movies (86.9%).
+  - **MovieLens-1M:** 3356 matches in a total of 3883 movies (86.5%).
 
 # What was done
 As proposed for the project timeline, this first week was devoted to the Entity Linking step, of Data Integration Module. The main contributions were:
