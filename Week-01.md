@@ -4,7 +4,7 @@ This week I devoted my time to Entity linking step for Data Integration. This st
 - A data integration CLI script (`data_integration.py`), that can convert the item, user and rating data into a standardized *.csv* file. This script can also map each item from the chosen dataset with their corresponding DBpedia's URI through SPARQL queries.
 - The Data Integration module (`data_integration/`), has the `Dataset` base class from which each RS dataset class will be derived. Through the methods provided by this class, the data integration script will be able to convert the RS dataset into a standardized *.csv* file and match each item with DBpedia resources.
 - The `MovieLens` class, derived from `Dataset`, loads the dataset and provides the main methods responsible for dealing with the specificities when converting the MovieLens dataset to a standardized *.csv* and matching items with DBpedia. MovieLens-100k and MovieLens-1M are supported by the classes `MovieLens100k` and `MovieLens1M`, respectively.
-- Prior Results of baselines: 
+- Initial results: 
   - **MovieLens-100k:** 1462 matches in a total of 1681 movies (86.9%).
   - **MovieLens-1M:** 3356 matches in a total of 3883 movies (86.5%).
 
@@ -154,8 +154,8 @@ Some movies has their names in other languages in parentheses, like: "Blue Angel
 
 Some other movies has the pattern like "Lion King, The (1994)", instead of "The Lion King (1994)", which is more close to its dbpedia resource [The_Lion_King](https://dbpedia.org/page/The_Lion_King).
 
-## Prior results
-These are the prior results when matching:
+## Initial results
+These are the inital results when matching:
 - **MovieLens-100k:** 1462 matches in a total of 1681 movies (86.9%);
 - **MovieLens-1M:** 3356 matches in a total of 3883 movies (86.5%).
 
