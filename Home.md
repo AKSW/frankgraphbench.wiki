@@ -15,5 +15,5 @@ The main goal of this project is to explore DBpedia's potential at enriching the
 # Weekly updates
 
 - [Community Bonding Period](Community-Bonding-Period)
-- [Week 1](week1)
+- [Week 1](Week1)
 
