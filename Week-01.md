@@ -141,7 +141,7 @@ The placeholder *\$name_regex* should be replaced with the movie title regex to 
 Considering the title "Toy Story (1995)", the `get_query_params()` return should be:
 ```python
 {
-    'name_regex': 'Toy.*Story',
+    'name_regex': '^Toy.*Story',
     'year_category': 'dbr:Category:1995_films'
 }
 ```
