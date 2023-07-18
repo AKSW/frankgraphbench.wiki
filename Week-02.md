@@ -42,11 +42,12 @@ SELECT DISTINCT ?artist WHERE {
 
 The placeholder *\$name_regex* should be replaced with the artist/band name regex to match the label.
 
-Considering the band "Daft Punk" the `get_query_params()` return should be:
+Considering the band "Daft Punk" the `get_map_query()` return should be:
 ```python
-{
+params = {
     'name_regex': '^Daft.*Punk',
 }
+return self.map_query_template.substitute(**params)
 ```
 
 # Parallel SPARQL queries

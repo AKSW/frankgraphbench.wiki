@@ -138,12 +138,13 @@ SELECT DISTINCT ?film WHERE {
 
 The placeholder *\$name_regex* should be replaced with the movie title regex to match the label. And *\$year_category* should be replaced with the corresponding dbpedia category *dbc:XYZT_films*.
 
-Considering the title "Toy Story (1995)", the `get_query_params()` return should be:
+Considering the title "Toy Story (1995)", the `get_map_query()` return should be:
 ```python
-{
+params = {
     'name_regex': '^Toy.*Story',
     'year_category': 'dbr:Category:1995_films'
 }
+return self.map_query_template.substitute(**params)
 ```
 
 ## Some other MovieLens details
