@@ -1,7 +1,7 @@
 # TL;DR
 During weeks 3 and 4, I wrapped up the Entity Linking step and started the Data Enriching step for Data Integration. I was able to code:
 - The class `Steam` and `BookCrossing` and its Entity linking related methods to match each dataset item with DBpedia;
-- The `enrich()` method of `MovieLens` class that is responsible for enriching each mapped item with some chosen DBpedia properties. The properties analyzed and selected are indicated in [data_integration/metadata.md](../data_integration/metadata.md)
+- The `enrich()` method of `MovieLens` class that is responsible for enriching each mapped item with some chosen DBpedia properties. The properties analyzed and selected are indicated in [data_integration/metadata.md](../blob/main/data_integration/metadata.md)
 
 Steam matching result:
 - 7549 matches in a total of 48988(15.41%)
@@ -50,7 +50,7 @@ The idea of this step is to enrich the RS dataset with useful DBpedia properties
 To perform the data enriching each `Dataset` subclass need to implement the following method:
 - `enrich(df_map)`: takes as argument a `pd.Dataframe()` corresponding to the mapping for the dataset and returns a `pd.Dataframe()` containing each *item_id* and their retrieved properties.
 
-Before performing the Data Enriching step, it is necessary to evaluate which DBpedia's properties can be useful for each RS domain. For now, the properties were selected using the rate of URIs with this property. The retrieved properties will be documented on [data_integration/metadata.md](../data_integration/metadata.md).
+Before performing the Data Enriching step, it is necessary to evaluate which DBpedia's properties can be useful for each RS domain. For now, the properties were selected using the rate of URIs with this property. The retrieved properties will be documented on [data_integration/metadata.md](../blob/main/data_integration/metadata.md).
 
 ## Enriching MovieLens
 
