@@ -163,11 +163,11 @@ Let's break down the main directives for the dataset:
 
 All Recommender System datasets will be modeled as a heterogenous network, with nodes of type `UserNode`, `ItemNode`, and `PropertyNode`. A rating from a user to an item will be represented as an edge between those nodes (the timestamp of the rating, is a property of this edge). On the other hand, an edge between an item and a property will indicate that this item has this property. And finally, an edge between two different users will indicate a social link between them.
 
-The class [`Graph`](https://github.com/AlvaroJoseLopes/Knowledge-Graph-aware-Recommender-Systems-with-DBpedia/blob/main/framework/dataloader/graph/graph.py) is a wrapper on the top of nx.Graph() that receives the ***dataset*** configuration and converts it as specified.
+The class [`Graph`](https://github.com/AlvaroJoseLopes/Knowledge-Graph-aware-Recommender-Systems-with-DBpedia/blob/main/framework/dataloader/graph/graph.py) is a wrapper on the top of `nx.Graph()` that receives the ***dataset*** configuration and converts it as specified.
 
 The following image is a sample of the network specified above:
 
-![netowork-example](network_example.png)
+![network-example](network_example.png)
 
 # Next Steps
 
