@@ -66,7 +66,7 @@ $$DCG@k = \sum_{i=1}^{k}\frac{rel_i}{\log_2(i+1)}$$
 
 The normalization is done by the Ideal Discounted Cumulative Gain at k:
 
-$$nDCG@k = \frac{DCG@k}{IDCG@k}$$
+$$nDCG@k = \dfrac{\text{DCG@k}}{\text{IDCG@k}}$$
 
 The final overall metric for all users is given by:
 
