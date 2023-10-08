@@ -22,4 +22,5 @@ The main goal of this project is to explore DBpedia's potential at enriching the
 - [Week 7 and 8](Week-07-and-08)
 - [Week 9 and 10](Week-09-and-10)
 - [Week 11 and 12](Week-11-and-12)
+- [Week 13 and 14](Week-13-and-14)
 
