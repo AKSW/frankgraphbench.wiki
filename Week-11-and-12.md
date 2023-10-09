@@ -50,7 +50,7 @@ $$
 
 Where precision $P$ is given by:
 
-$$P(k) = \frac{\text{\# of relevant recommendations}}{\text{\# of recommended items}} = \frac{\text{\# of relevant recommendations}}{k}$$
+$$P(k) = \frac{\text{n of relevant recommendations}}{\text{n of recommended items}} = \frac{\text{n of relevant recommendations}}{k}$$
 
 Finally, the $\text{MAP@N}$ for a set of users $U$ is given by:
 
